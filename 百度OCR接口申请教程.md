@@ -1,12 +1,13 @@
 ### 免费额度：
 百度云最近新发公告将对免费额度进行调整，大意：在2021年5月27日前登陆百度云实名认证（应该不用扫脸）并使用过该接口可保持原有的每天50000次额度，否则超时未实名降为每月200次，超时实名降为每月1000次，请正在或将要使(bai)用(piao)百度OCR API版接口的同学注意。
+
 完整公告：https://dwz.cn/RxUDwxuW
 
 ### 价格参考：
 https://ai.baidu.com/ai-doc/OCR/9k3h7xuv6
 
 ### 教程开始：
-1. 打开页面：https://ai.baidu.com/tech/ocr/，点击“立即使用”
+1. 打开页面：https://ai.baidu.com/tech/ocr/ 点击“立即使用”
 ![](https://raw.githubusercontent.com/miaomiaosoft/PandaOCR.Pro/main/images/%E7%99%BE%E5%BA%A6OCR%E6%8E%A5%E5%8F%A3%E7%94%B3%E8%AF%B7%20(2).jpg)
 
 2. 注册或使用已有百度帐号登陆
